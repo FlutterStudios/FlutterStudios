@@ -1,16 +1,22 @@
-## Hi there 👋
+# Flutter Studios
 
-<!--
-**FlutterStudios/FlutterStudios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent software development focused on practical mobile applications, native system integration, and connected devices.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Focus |
+| --- | --- |
+| **Findora** | File discovery and organization on Android. |
+| **Relay** | Wireless file transfer between Android and Windows. |
+| **Huawei Router Manager** | Local-network router management and diagnostics. |
+
+## Technologies
+
+- **Mobile development:** Flutter, Dart, Android SDK
+- **System integration:** Native Android APIs, local storage, device communication
+- **Networking:** TCP/IP, HTTP, Wi-Fi, Bluetooth, peer-to-peer communication
+- **Design:** Material Design, responsive interfaces, usability and performance
+
+## Development focus
+
+Building lightweight, useful software with thoughtful interfaces, reliable functionality, and practical real-world applications.
